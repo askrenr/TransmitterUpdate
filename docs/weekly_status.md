@@ -1,7 +1,7 @@
 # Weekly Mallard Migration Status
 
-**Window:** 2026-10-29 to 2026-11-28 (UTC)
-**Transmitters reporting:** 31  |  **GPS fixes:** 19,246
+**Window:** 2026-10-30 to 2026-11-29 (UTC)
+**Transmitters reporting:** 30  |  **GPS fixes:** 19,358
 
 **This week:** Of 25 transmitters reporting this week, 17 moved 150+ km south and none moved north.
 
@@ -13,7 +13,7 @@
 
 **% = chance at least one tracked bird makes a big move that night.** Red bars: expected number of big moves south (150 km or more) each night. Green bars: expected number of birds arriving in the Lower Mississippi Valley. Days 4–7 (hatched) are lower confidence: wind forecasts beyond 3 days are less reliable.
 
-_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Nov 28, 6:30 AM CT._
+_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Nov 28, 12:28 PM CT._
 
 ## Latitude by day
 
@@ -29,32 +29,32 @@ _Transmitters by state/province in ISO week 48 of each year (top 10 by this year
 
 ## Current state/province distribution (latest fix per transmitter)
 
-- Missouri: 22.6% (n=7)
-- Arkansas: 19.4% (n=6)
-- North Dakota: 19.4% (n=6)
-- Iowa: 12.9% (n=4)
-- Saskatchewan: 9.7% (n=3)
-- South Dakota: 9.7% (n=3)
+- Missouri: 33.3% (n=10)
+- Arkansas: 20% (n=6)
+- Iowa: 10% (n=3)
+- North Dakota: 10% (n=3)
+- Saskatchewan: 10% (n=3)
+- South Dakota: 6.7% (n=2)
 
 ## Migration status (by transmitter, last 30 days)
 
-- Local: 9 (29%)
-- Transitional: 1 (3.2%)
-- Migrating: 21 (67.7%)
+- Local: 7 (23.3%)
+- Transitional: 1 (3.3%)
+- Migrating: 22 (73.3%)
 
 ## Notes
 
-State/province percentages reflect the **current location of each transmitter**, its most recent GPS fix in the 30-day window, rather than the total number of GPS fixes collected. Migration status compares each transmitter's first and last fix in the window: **Migrating** is 150+ km with at least 1° of latitude change in either direction, **Transitional** is 60+ km without that, and **Local** is everything else. 21 transmitters are classed as migrating (21 south), 1 transitional and 9 local.
+State/province percentages reflect the **current location of each transmitter**, its most recent GPS fix in the 30-day window, rather than the total number of GPS fixes collected. Migration status compares each transmitter's first and last fix in the window: **Migrating** is 150+ km with at least 1° of latitude change in either direction, **Transitional** is 60+ km without that, and **Local** is everything else. 22 transmitters are classed as migrating (22 south), 1 transitional and 7 local.
 
 ## Top movers (net displacement, last 30 days)
 
 | Bird ID | Net displacement (km) | Direction | Lat change (°) | Current location |
 |:--|--:|:--|--:|:--|
+| 377529 | 2,434 | south | -18.37 | Missouri |
 | 377511 | 2,400 | south | -18.4 | Arkansas |
-| 377529 | 2,213 | south | -16.57 | Iowa |
-| 247414 | 2,204 | south | -17.02 | Arkansas |
-| 377523 | 2,147 | south | -16.33 | Arkansas |
-| 247412 | 2,047 | south | -15.25 | Missouri |
+| 377521 | 2,310 | south | -15.72 | Missouri |
+| 247414 | 2,221 | south | -17.18 | Arkansas |
+| 377523 | 2,153 | south | -16.38 | Arkansas |
 
 ## State-to-state movements (last 30 days)
 
