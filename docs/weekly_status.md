@@ -1,7 +1,7 @@
 # Weekly Mallard Migration Status
 
-**Window:** 2026-11-01 to 2026-12-01 (UTC)
-**Transmitters reporting:** 29  |  **GPS fixes:** 19,725
+**Window:** 2026-11-02 to 2026-12-02 (UTC)
+**Transmitters reporting:** 29  |  **GPS fixes:** 19,683
 
 **This week:** Of 26 transmitters reporting this week, 5 moved 150+ km south and 1 moved north.
 
@@ -13,7 +13,7 @@
 
 **% = chance at least one tracked bird makes a big move that night.** Red bars: expected number of big moves south (150 km or more) each night. Green bars: expected number of birds arriving in the Lower Mississippi Valley. Days 4–7 (hatched) are lower confidence: wind forecasts beyond 3 days are less reliable.
 
-_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 1, 6:39 AM CT._
+_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 1, 12:36 PM CT._
 
 ## Latitude by day
 
@@ -50,10 +50,10 @@ State/province percentages reflect the **current location of each transmitter**,
 
 | Bird ID | Net displacement (km) | Direction | Lat change (°) | Current location |
 |:--|--:|:--|--:|:--|
-| 377521 | 2,472 | south | -17.21 | Arkansas |
-| 377529 | 2,438 | south | -18.45 | Missouri |
-| 377511 | 2,400 | south | -18.41 | Arkansas |
-| 377523 | 2,148 | south | -16.33 | Arkansas |
+| 377521 | 2,473 | south | -17.22 | Arkansas |
+| 377529 | 2,440 | south | -18.47 | Missouri |
+| 377511 | 2,400 | south | -18.4 | Arkansas |
+| 377523 | 2,153 | south | -16.38 | Arkansas |
 | 247414 | 2,068 | south | -15.22 | Arkansas |
 
 ## State-to-state movements (last 30 days)
