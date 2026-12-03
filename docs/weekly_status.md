@@ -1,19 +1,19 @@
 # Weekly Mallard Migration Status
 
 **Window:** 2026-11-03 to 2026-12-03 (UTC)
-**Transmitters reporting:** 29  |  **GPS fixes:** 19,726
+**Transmitters reporting:** 29  |  **GPS fixes:** 19,858
 
 **This week:** Of 25 transmitters reporting this week, 6 moved 150+ km south and none moved north.
 
 ## Migration outlook (next 7 days)
 
-**Next 7 days: about 3 of the 16 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
+**Next 7 days: about 3 of the 15 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
 
 <iframe src="data/fig_outlook.html" width="100%" height="350" style="border:0" loading="lazy"></iframe>
 
 **% = chance at least one tracked bird makes a big move that night.** Red bars: expected number of big moves south (150 km or more) each night. Green bars: expected number of birds arriving in the Lower Mississippi Valley. Days 4–7 (hatched) are lower confidence: wind forecasts beyond 3 days are less reliable.
 
-_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 2, 6:40 AM CT._
+_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 3, 6:39 AM CT._
 
 ## Latitude by day
 
@@ -29,8 +29,8 @@ _Transmitters by state/province in ISO week 49 of each year (top 10 by this year
 
 ## Current state/province distribution (latest fix per transmitter)
 
-- Missouri: 31% (n=9)
-- Arkansas: 27.6% (n=8)
+- Missouri: 34.5% (n=10)
+- Arkansas: 24.1% (n=7)
 - Iowa: 13.8% (n=4)
 - Saskatchewan: 10.3% (n=3)
 - South Dakota: 6.9% (n=2)
@@ -50,11 +50,11 @@ State/province percentages reflect the **current location of each transmitter**,
 
 | Bird ID | Net displacement (km) | Direction | Lat change (°) | Current location |
 |:--|--:|:--|--:|:--|
-| 377521 | 2,473 | south | -17.22 | Arkansas |
+| 377521 | 2,477 | south | -17.28 | Arkansas |
 | 377529 | 2,440 | south | -18.47 | Missouri |
 | 377511 | 2,400 | south | -18.41 | Arkansas |
-| 247414 | 2,220 | south | -17.07 | Arkansas |
-| 377523 | 2,146 | south | -16.32 | Arkansas |
+| 247414 | 2,221 | south | -17.07 | Arkansas |
+| 377523 | 2,148 | south | -16.33 | Arkansas |
 
 ## State-to-state movements (last 30 days)
 
