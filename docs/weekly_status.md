@@ -1,19 +1,19 @@
 # Weekly Mallard Migration Status
 
 **Window:** 2026-11-08 to 2026-12-08 (UTC)
-**Transmitters reporting:** 27  |  **GPS fixes:** 20,322
+**Transmitters reporting:** 27  |  **GPS fixes:** 20,336
 
 **This week:** Of 23 transmitters reporting this week, 1 moved 150+ km south and none moved north.
 
 ## Migration outlook (next 7 days)
 
-**Next 7 days: about 2 of the 14 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
+**Next 7 days: about 3 of the 14 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
 
 <iframe src="data/fig_outlook.html" width="100%" height="350" style="border:0" loading="lazy"></iframe>
 
 **% = chance at least one tracked bird makes a big move that night.** Red bars: expected number of big moves south (150 km or more) each night. Green bars: expected number of birds arriving in the Lower Mississippi Valley. Days 4–7 (hatched) are lower confidence: wind forecasts beyond 3 days are less reliable.
 
-_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 7, 12:35 PM CT._
+_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 8, 6:32 AM CT._
 
 ## Latitude by day
 
@@ -51,9 +51,9 @@ State/province percentages reflect the **current location of each transmitter**,
 | Bird ID | Net displacement (km) | Direction | Lat change (°) | Current location |
 |:--|--:|:--|--:|:--|
 | 377529 | 2,443 | south | -18.5 | Missouri |
-| 377523 | 2,245 | south | -17.35 | Arkansas |
+| 377523 | 2,267 | south | -17.6 | Arkansas |
+| 377521 | 2,161 | south | -14.92 | Arkansas |
 | 377511 | 2,161 | south | -16.69 | Arkansas |
-| 377521 | 2,158 | south | -14.86 | Arkansas |
 | 377528 | 1,991 | south | -14.55 | Missouri |
 
 ## State-to-state movements (last 30 days)
