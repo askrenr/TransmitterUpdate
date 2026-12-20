@@ -1,19 +1,19 @@
 # Weekly Mallard Migration Status
 
 **Window:** 2026-11-20 to 2026-12-20 (UTC)
-**Transmitters reporting:** 28  |  **GPS fixes:** 19,183
+**Transmitters reporting:** 28  |  **GPS fixes:** 19,133
 
 **This week:** Of 23 transmitters reporting this week, 2 moved 150+ km south and none moved north.
 
 ## Migration outlook (next 7 days)
 
-**Next 7 days: fewer than 1 of the 11 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
+**Next 7 days: about 1 of the 9 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
 
 <iframe src="data/fig_outlook.html" width="100%" height="350" style="border:0" loading="lazy"></iframe>
 
 **% = chance at least one tracked bird makes a big move that night.** Red bars: expected number of big moves south (150 km or more) each night. Green bars: expected number of birds arriving in the Lower Mississippi Valley. Days 4–7 (hatched) are lower confidence: wind forecasts beyond 3 days are less reliable.
 
-_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 19, 12:25 PM CT._
+_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 20, 6:26 AM CT._
 
 ## Latitude by day
 
@@ -29,7 +29,7 @@ _Transmitters by state/province in ISO week 51 of each year (top 10 by this year
 
 ## Current state/province distribution (latest fix per transmitter)
 
-- Arkansas: 35.7% (n=10)
+- Arkansas: 39.3% (n=11)
 - Missouri: 32.1% (n=9)
 - Iowa: 14.3% (n=4)
 - Alberta: 3.6% (n=1)
@@ -52,8 +52,8 @@ State/province percentages reflect the **current location of each transmitter**,
 | 377532 | 2,250 | south | -17.59 | Arkansas |
 | 377523 | 2,133 | south | -16.37 | Arkansas |
 | 377528 | 1,961 | south | -14.4 | Missouri |
-| 377521 | 1,721 | south | -12.74 | Tennessee |
 | 377526 | 1,686 | south | -13.45 | Arkansas |
+| 377511 | 1,648 | south | -13.22 | Arkansas |
 
 ## State-to-state movements (last 30 days)
 
