@@ -1,7 +1,7 @@
 # Weekly Mallard Migration Status
 
 **Window:** 2026-11-23 to 2026-12-23 (UTC)
-**Transmitters reporting:** 28  |  **GPS fixes:** 20,061
+**Transmitters reporting:** 28  |  **GPS fixes:** 19,773
 
 **This week:** None of the 23 transmitters reporting this week moved more than 150 km north or south.
 
@@ -29,7 +29,7 @@ _Transmitters by state/province in ISO week 52 of each year (top 10 by this year
 
 ## Current state/province distribution (latest fix per transmitter)
 
-- Arkansas: 35.7% (n=10)
+- Arkansas: 39.3% (n=11)
 - Missouri: 32.1% (n=9)
 - Iowa: 14.3% (n=4)
 - South Dakota: 7.1% (n=2)
@@ -50,11 +50,11 @@ State/province percentages reflect the **current location of each transmitter**,
 
 | Bird ID | Net displacement (km) | Direction | Lat change (°) | Current location |
 |:--|--:|:--|--:|:--|
-| 377521 | 1,721 | south | -12.75 | Tennessee |
 | 377528 | 1,678 | south | -12.26 | Missouri |
-| 377547 | 1,486 | south | -12.01 | Arkansas |
-| 377532 | 1,358 | south | -10.63 | Arkansas |
-| 247417 | 1,165 | south | -9.7 | Missouri |
+| 377521 | 1,606 | south | -12.15 | Arkansas |
+| 377547 | 1,485 | south | -12.01 | Arkansas |
+| 377532 | 1,358 | south | -10.62 | Arkansas |
+| 247417 | 1,163 | south | -9.68 | Missouri |
 
 ## State-to-state movements (last 30 days)
 
