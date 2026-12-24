@@ -1,8 +1,8 @@
 {
-  "window_start_utc": "2026-11-24 12:21:58 UTC",
-  "window_end_utc": "2026-12-24 12:21:58 UTC",
+  "window_start_utc": "2026-11-24 18:19:24 UTC",
+  "window_end_utc": "2026-12-24 18:19:24 UTC",
   "n_devices": 28,
-  "n_fixes": 19694,
+  "n_fixes": 19799,
   "headline": "Of 22 transmitters reporting this week, 1 moved 150+ km south and none moved north.",
   "n_north_week": 0,
   "n_south_week": 1,
@@ -12,43 +12,43 @@
       "state_province": "Missouri",
       "n_devices": 11,
       "prop": 0.3929,
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "state_province": "Arkansas",
       "n_devices": 10,
       "prop": 0.3571,
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "state_province": "Iowa",
       "n_devices": 3,
       "prop": 0.1071,
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "state_province": "South Dakota",
       "n_devices": 2,
       "prop": 0.0714,
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "state_province": "Alberta",
       "n_devices": 1,
       "prop": 0.0357,
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "state_province": "Illinois",
       "n_devices": 1,
       "prop": 0.0357,
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     }
   ],
   "current_device_locations": [
@@ -60,8 +60,8 @@
       "lat": 53.5,
       "state_province": "Alberta",
       "state_abbrev": "AB",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "247414",
@@ -71,8 +71,8 @@
       "lat": 34.5,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "247446",
@@ -82,8 +82,8 @@
       "lat": 36.25,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "370818",
@@ -93,8 +93,8 @@
       "lat": 34.5,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377511",
@@ -104,19 +104,19 @@
       "lat": 34.75,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377513",
       "individual_id": "8163509466",
-      "timestamp": "2026-12-22 16:16:35",
+      "timestamp": "2026-12-24 16:16:24",
       "lon": -91.75,
       "lat": 34.5,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377521",
@@ -126,63 +126,63 @@
       "lat": 35.75,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377523",
       "individual_id": "8163509446",
-      "timestamp": "2026-12-24 01:47:36",
+      "timestamp": "2026-12-24 09:47:35",
       "lon": -91.5,
       "lat": 34.25,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377526",
       "individual_id": "8163509449",
-      "timestamp": "2026-12-23 20:12:29",
+      "timestamp": "2026-12-24 14:11:57",
       "lon": -91,
       "lat": 35.25,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377532",
       "individual_id": "8163509454",
-      "timestamp": "2026-12-22 02:07:53",
+      "timestamp": "2026-12-24 08:08:23",
       "lon": -91.5,
       "lat": 34.25,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377547",
       "individual_id": "8163509438",
-      "timestamp": "2026-12-23 12:57:04",
+      "timestamp": "2026-12-24 06:56:19",
       "lon": -90.75,
       "lat": 35.25,
       "state_province": "Arkansas",
       "state_abbrev": "AR",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377524",
       "individual_id": "8265478842",
-      "timestamp": "2026-12-23 04:12:35",
+      "timestamp": "2026-12-24 16:12:08",
       "lon": -90.75,
       "lat": 39.25,
       "state_province": "Illinois",
       "state_abbrev": "IL",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "227229",
@@ -192,8 +192,8 @@
       "lat": 43.5,
       "state_province": "Iowa",
       "state_abbrev": "IA",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "247435",
@@ -203,19 +203,19 @@
       "lat": 40.75,
       "state_province": "Iowa",
       "state_abbrev": "IA",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377535",
       "individual_id": "8163509426",
-      "timestamp": "2026-12-23 11:50:04",
-      "lon": -94,
-      "lat": 41.5,
+      "timestamp": "2026-12-24 05:50:29",
+      "lon": -93.75,
+      "lat": 41,
       "state_province": "Iowa",
       "state_abbrev": "IA",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "236645",
@@ -225,8 +225,8 @@
       "lat": 38.25,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "247412",
@@ -236,8 +236,8 @@
       "lat": 36.5,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "247417",
@@ -247,8 +247,8 @@
       "lat": 38.5,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "247429",
@@ -258,8 +258,8 @@
       "lat": 40,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377517",
@@ -269,8 +269,8 @@
       "lat": 40,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377528",
@@ -280,52 +280,52 @@
       "lat": 37,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377529",
       "individual_id": "8163509453",
-      "timestamp": "2026-12-23 01:32:48",
+      "timestamp": "2026-12-24 13:32:35",
       "lon": -93.25,
       "lat": 39.75,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377538",
       "individual_id": "8163509428",
-      "timestamp": "2026-12-23 12:01:35",
+      "timestamp": "2026-12-24 06:01:35",
       "lon": -90.5,
       "lat": 38.75,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377542",
       "individual_id": "8163509431",
-      "timestamp": "2026-12-23 12:14:35",
-      "lon": -94.75,
-      "lat": 40.25,
+      "timestamp": "2026-12-24 06:14:04",
+      "lon": -90.25,
+      "lat": 37,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377545",
       "individual_id": "8265478837",
-      "timestamp": "2026-12-23 18:25:35",
+      "timestamp": "2026-12-24 12:25:14",
       "lon": -94,
       "lat": 40,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377548",
@@ -335,19 +335,19 @@
       "lat": 39.5,
       "state_province": "Missouri",
       "state_abbrev": "MO",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377514",
       "individual_id": "8163509467",
-      "timestamp": "2026-12-22 00:42:53",
-      "lon": -97.5,
+      "timestamp": "2026-12-23 20:51:02",
+      "lon": -97.75,
       "lat": 44.75,
       "state_province": "South Dakota",
       "state_abbrev": "SD",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     },
     {
       "device_id": "377515",
@@ -357,8 +357,8 @@
       "lat": 45.75,
       "state_province": "South Dakota",
       "state_abbrev": "SD",
-      "window_start_utc": "2026-11-24 12:21:58",
-      "window_end_utc": "2026-12-24 12:21:58"
+      "window_start_utc": "2026-11-24 18:19:24",
+      "window_end_utc": "2026-12-24 18:19:24"
     }
   ],
   "migration_status": [
@@ -381,19 +381,19 @@
   "leaders": [
     {
       "device_id": "377528",
-      "n_fixes": 704,
-      "start_time": "2026-11-24 12:48:19",
+      "n_fixes": 698,
+      "start_time": "2026-11-24 18:48:05",
       "end_time": "2026-12-24 01:47:46",
       "start_lon": -102.25,
       "start_lat": 49.25,
       "end_lon": -90,
       "end_lat": 37,
-      "net_km": 1678,
+      "net_km": 1679,
       "lat_change": -12.26,
       "max_lat": 49.25,
       "min_lat": 37,
       "top_state": "Missouri",
-      "top_state_prop": 0.8665,
+      "top_state_prop": 0.8739,
       "current_state": "Missouri",
       "current_state_abbrev": "MO",
       "migration_status": "Migrating",
@@ -401,8 +401,8 @@
     },
     {
       "device_id": "377521",
-      "n_fixes": 520,
-      "start_time": "2026-11-24 12:34:53",
+      "n_fixes": 514,
+      "start_time": "2026-11-24 18:34:25",
       "end_time": "2026-12-17 00:34:20",
       "start_lon": -101.5,
       "start_lat": 47.75,
@@ -413,7 +413,7 @@
       "max_lat": 47.75,
       "min_lat": 35,
       "top_state": "Arkansas",
-      "top_state_prop": 0.7942,
+      "top_state_prop": 0.8035,
       "current_state": "Arkansas",
       "current_state_abbrev": "AR",
       "migration_status": "Migrating",
@@ -421,19 +421,19 @@
     },
     {
       "device_id": "377547",
-      "n_fixes": 688,
-      "start_time": "2026-11-24 12:56:05",
-      "end_time": "2026-12-23 12:57:04",
+      "n_fixes": 700,
+      "start_time": "2026-11-24 18:55:46",
+      "end_time": "2026-12-24 06:56:19",
       "start_lon": -98.5,
       "start_lat": 47.25,
       "end_lon": -90.75,
       "end_lat": 35.25,
-      "net_km": 1486,
-      "lat_change": -12.02,
+      "net_km": 1480,
+      "lat_change": -11.95,
       "max_lat": 47.25,
       "min_lat": 35.25,
       "top_state": "North Dakota",
-      "top_state_prop": 0.641,
+      "top_state_prop": 0.6214,
       "current_state": "Arkansas",
       "current_state_abbrev": "AR",
       "migration_status": "Migrating",
@@ -441,9 +441,9 @@
     },
     {
       "device_id": "377532",
-      "n_fixes": 634,
-      "start_time": "2026-11-24 13:07:49",
-      "end_time": "2026-12-22 02:07:53",
+      "n_fixes": 675,
+      "start_time": "2026-11-24 19:07:58",
+      "end_time": "2026-12-24 08:08:23",
       "start_lon": -99.25,
       "start_lat": 44.75,
       "end_lon": -91.5,
@@ -453,7 +453,7 @@
       "max_lat": 44.75,
       "min_lat": 34.25,
       "top_state": "Missouri",
-      "top_state_prop": 0.6183,
+      "top_state_prop": 0.5807,
       "current_state": "Arkansas",
       "current_state_abbrev": "AR",
       "migration_status": "Migrating",
@@ -461,8 +461,8 @@
     },
     {
       "device_id": "247417",
-      "n_fixes": 1278,
-      "start_time": "2026-11-24 16:19:37",
+      "n_fixes": 1274,
+      "start_time": "2026-11-24 18:25:26",
       "end_time": "2026-12-22 19:06:36",
       "start_lon": -99,
       "start_lat": 48,
@@ -473,7 +473,7 @@
       "max_lat": 48.25,
       "min_lat": 38.5,
       "top_state": "Missouri",
-      "top_state_prop": 0.8404,
+      "top_state_prop": 0.843,
       "current_state": "Missouri",
       "current_state_abbrev": "MO",
       "migration_status": "Migrating",
