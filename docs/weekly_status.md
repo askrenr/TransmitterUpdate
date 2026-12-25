@@ -1,19 +1,19 @@
 # Weekly Mallard Migration Status
 
 **Window:** 2026-11-25 to 2026-12-25 (UTC)
-**Transmitters reporting:** 28  |  **GPS fixes:** 19,635
+**Transmitters reporting:** 28  |  **GPS fixes:** 19,550
 
-**This week:** Of 22 transmitters reporting this week, 5 moved 150+ km south and none moved north.
+**This week:** Of 22 transmitters reporting this week, 6 moved 150+ km south and none moved north.
 
 ## Migration outlook (next 7 days)
 
-**Next 7 days: about 1 of the 12 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
+**Next 7 days: fewer than 1 of the 10 tracked birds not yet in the Lower Mississippi Valley expected to make a big move south (150 km or more).** Fewer than 1 expected to arrive in the Lower Mississippi Valley.
 
 <iframe src="data/fig_outlook.html" width="100%" height="350" style="border:0" loading="lazy"></iframe>
 
 **% = chance at least one tracked bird makes a big move that night.** Red bars: expected number of big moves south (150 km or more) each night. Green bars: expected number of birds arriving in the Lower Mississippi Valley. Days 4–7 (hatched) are lower confidence: wind forecasts beyond 3 days are less reliable.
 
-_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 24, 12:26 PM CT._
+_Group forecast for the tracked birds only, from weather forecasts and past fall movements; each bird is scored from its last known area. Updated Dec 25, 6:27 AM CT._
 
 ## Latitude by day
 
@@ -29,8 +29,8 @@ _Transmitters by state/province in ISO week 52 of each year (top 10 by this year
 
 ## Current state/province distribution (latest fix per transmitter)
 
-- Arkansas: 35.7% (n=10)
-- Missouri: 35.7% (n=10)
+- Arkansas: 39.3% (n=11)
+- Missouri: 32.1% (n=9)
 - Illinois: 10.7% (n=3)
 - Iowa: 7.1% (n=2)
 - South Dakota: 7.1% (n=2)
@@ -38,22 +38,22 @@ _Transmitters by state/province in ISO week 52 of each year (top 10 by this year
 
 ## Migration status (by transmitter, last 30 days)
 
-- Local: 13 (46.4%)
+- Local: 12 (42.9%)
 - Transitional: 4 (14.3%)
-- Migrating: 11 (39.3%)
+- Migrating: 12 (42.9%)
 
 ## Notes
 
-State/province percentages reflect the **current location of each transmitter**, its most recent GPS fix in the 30-day window, rather than the total number of GPS fixes collected. Migration status compares each transmitter's first and last fix in the window: **Migrating** is 150+ km with at least 1° of latitude change in either direction, **Transitional** is 60+ km without that, and **Local** is everything else. 11 transmitters are classed as migrating (11 south), 4 transitional and 13 local.
+State/province percentages reflect the **current location of each transmitter**, its most recent GPS fix in the 30-day window, rather than the total number of GPS fixes collected. Migration status compares each transmitter's first and last fix in the window: **Migrating** is 150+ km with at least 1° of latitude change in either direction, **Transitional** is 60+ km without that, and **Local** is everything else. 12 transmitters are classed as migrating (12 south), 4 transitional and 12 local.
 
 ## Top movers (net displacement, last 30 days)
 
 | Bird ID | Net displacement (km) | Direction | Lat change (°) | Current location |
 |:--|--:|:--|--:|:--|
 | 377528 | 1,679 | south | -12.26 | Missouri |
-| 377521 | 1,605 | south | -12.14 | Arkansas |
+| 377521 | 1,606 | south | -12.15 | Arkansas |
 | 377547 | 1,480 | south | -11.95 | Arkansas |
-| 377532 | 1,358 | south | -10.62 | Arkansas |
+| 377532 | 1,358 | south | -10.63 | Arkansas |
 | 247417 | 1,162 | south | -9.68 | Missouri |
 
 ## State-to-state movements (last 30 days)
